@@ -1,0 +1,2 @@
+Rocontasa backend uses [MongoDB](http://www.mongodb.org/) database for storing data and running algorithms.
+The algorithms are nothing but queries ran in MongoDB, where as these queries require long time to process if we don't set the indexes properly.
